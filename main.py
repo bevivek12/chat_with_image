@@ -29,11 +29,11 @@ def get_answer(image, text):
     except Exception as e:
         return str(e)
 
-# Set up the Streamlit app
+
 st.title("Visual Question Answering by vivek kumar")
 st.write("Upload an image and enter a question to get an answer.")
 
-# Create columns for image upload and input fields
+
 col1, col2 = st.columns(2)
 
 
